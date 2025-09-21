@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f9; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    form { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+    input, textarea, button { width: 100%; margin-bottom: 12px; padding: 10px; border-radius: 6px; border: 1px solid #ccc; font-size: 14px; }
+    button { background: #2563eb; color: white; border: none; cursor: pointer; font-weight: bold; }
+    button:hover { background: #1e4ecf; }
+  </style>
+</head>
+<body>
+
+  <form action="https://formsubmit.co/h5742459@gmail.com" method="POST" enctype="multipart/form-data">
+    <h2>Contact Me</h2>
+    
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Type your message here..." rows="5" required></textarea>
+    <input type="file" name="attachment" required>
+
+    <!-- Prevents spam -->
+    <input type="hidden" name="_captcha" value="false">
+    <!-- Redirect after submission -->
+    <input type="hidden" name="_next" value="testtwo.html">
+    <!-- Optional: Add a subject -->
+    <input type="hidden" name="_subject" value="New message from Contact Form">
+
+    
+    
+
+    <button type="submit">Send Message</button>
+  </form>
+
+</body>
+</html>
